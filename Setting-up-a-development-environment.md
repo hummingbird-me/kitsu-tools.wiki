@@ -46,7 +46,7 @@ Cursive lines are bugfixes and/or optional, just read them carefully and decide 
  * All other settings don't need to be changed, you can however adjust the RAM and disk size for your need.
 * Start your new VM and select the `Ubuntu image` you previously downloaded and run through the setup.
 * Open the VM's network settings (`Machine > Settings > Network`) and change the type of the adapter to `bridge`.
-* Select `Device > Insert medium with guest extension` and run through the setup.
+* **(\*1)** Select `Device > Insert medium with guest extension` and run through the setup.
 	* *If this isn't working, navigate to `/media/VBOXADDI...` autocomplete it (version number)*
 	* *Install Guest module via `sh VBoxLinuxAdditions.run`*
 * Select `Edit > Shared folders` in the VirtualBox Overview and click the `+` icon to add a new shared folder
@@ -57,3 +57,5 @@ Cursive lines are bugfixes and/or optional, just read them carefully and decide 
  * Navigate to `%systemroot%\system32\drivers\etc` on windows and edit the file `hosts`
  * Add the ip you copied and the name you want to link it on a new line: `192.168.1.38 hummingbird.cb`
  * Save the file and request the url in your webbrowser to see if it works `hummingbird.cb:3000`
+
+**(\*1)** The following three steps describe a setup using the Virtual Box shared folders. However, the performance of shared folders is horrible. (Rendering the page can take up to one minute!) I guess they screwed up the filesystem handling since it worked all fine in earlier versions but for now, I'd suggest using a FTP based solution. Installing and configuring vsftpd and setting up WinSCP with Directory Sincing on the main machine works fine, although it's a pretty laborious workaround.
