@@ -1,6 +1,6 @@
 # OS X
 
-* Install Homebrew: http://brew.sh/
+1. Install Homebrew: http://brew.sh/
 * Install Ruby 2.1.2 using RVM: https://rvm.io/rvm/install
 * Using Homebrew install the following packages: `git`, `curl`, `v8`, `redis`
 * Install Postgres.app: http://postgresapp.com/
@@ -10,9 +10,9 @@
 
 # Linux
 
-* Set up the PGDG apt repository http://www.postgresql.org/about/news/1432/
+1. Set up the PGDG apt repository http://www.postgresql.org/about/news/1432/
 * Add the Postgresql package repository via `sudo add-apt-repository ppa:pitti/postgresql`
-* Update packagelist via `sudo apt-get udpate`
+* Update packagelist via `sudo apt-get update`
 * Install the needed packages via `sudo apt-get install vim ntp curl build-essential git libcurl4-openssl-dev libmysqlclient-dev libreadline-dev libssl-dev libxml2-dev libxslt1-dev zlib1g-dev libpq-dev libpq5 python-psycopg2 pgdg-keyring postgresql-9.2 postgresql-contrib-9.2`
 * Install RVM via `\curl -L https://get.rvm.io | bash -s stable --ruby=2.1.0`
  * Check the current ruby version via `ruby -v`, if it's not set to 2.1.0, try the following
@@ -22,14 +22,14 @@
 * Create a new database user for your user with
  * `psql -U postgres` to access the prompt
  * `CREATE USER username`
-* Get a database dump from Vikhyat and load it via `pg_restore -U username -d dbname dumpfile`
+* Get a database dump from [Vikhyat](https://github.com/vikhyat) and load it via `pg_restore -U username -d dbname dumpfile`
 * Navigate to your shared folder and get a copy of Hummingbird via `git clone https://github.com/vikhyat/hummingbird.git`
 * Install bundle via `bundle install` (You might need to add some dependencies, just follow the instructions it gives you)
 * `bundle exec foreman start`
  * *If `redis`outputs an error while starting the bundle, navigate to `/var/log/redis` and check the log file via `tail r...` (autocomplete). It contains further instructions on how to solve the issue*
  * *If `unicorn`failed starting `postgresql` with the error `no password supplied`, edit the `/etc/postgresql/9.2/main/pg_hba.conf` and replace the `peer` / `md5` in every uncommented line with `grant`*
 * You can now access your local Hummingbird copy via `localhost:3000`
- * If the page itself displays database errors, check your user's permissions
+ * If the page itself displays database errors, check your user permissions
  * Alternatively just `ALTER USER yourname WITH SUPERUSER` to bypass security
 
 # Windows
@@ -37,7 +37,7 @@
 This setup is using `Ubuntu` running inside `VirtualBox` on a Windows machine.  
 Cursive lines are bugfixes and/or optional, just read them carefully and decide what to do.
 
-* Make sure that you have enabled the `VT-x` / `AMD-v` settings in your BIOS,  
+1. Make sure that you have enabled the `VT-x` / `AMD-v` settings in your BIOS,  
  otherwise VirtualBox will not boot correctly.
 * Download a copy of `Ubuntu` from http://www.ubuntu.com/download/desktop
 * Download and Install `VirtualBox` from http://virtualbox.org
