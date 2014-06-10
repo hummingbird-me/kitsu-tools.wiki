@@ -23,7 +23,7 @@
  * `psql -U postgres` to access the prompt
  * `CREATE USER username`
 * Get a database dump from [Vikhyat](https://github.com/vikhyat) and load it via `pg_restore -U username -d dbname dumpfile`
-* Navigate to your shared folder and get a copy of Hummingbird via `git clone https://github.com/vikhyat/hummingbird.git`
+* Navigate to your shared folder and get a copy of Hummingbird via `git clone https://github.com/hummingbird-me/hummingbird.git`
 * Install bundle via `bundle install` (You might need to add some dependencies, just follow the instructions it gives you)
 * `bundle exec foreman start`
  * *If `redis`outputs an error while starting the bundle, navigate to `/var/log/redis` and check the log file via `tail r...` (autocomplete). It contains further instructions on how to solve the issue*
