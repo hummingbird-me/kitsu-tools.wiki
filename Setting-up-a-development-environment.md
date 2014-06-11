@@ -59,3 +59,5 @@ Cursive lines are bugfixes and/or optional, just read them carefully and decide 
  * Save the file and request the url in your webbrowser to see if it works `hummingbird.cb:3000`
 
 **(\*1)** The following three steps describe a setup using the Virtual Box shared folders. However, the performance of shared folders is horrible. (Rendering the page can take up to one minute!) I guess they screwed up the filesystem handling since it worked all fine in earlier versions but for now, I'd suggest using a FTP based solution. Installing and configuring vsftpd and setting up WinSCP with Directory Sincing on the main machine works fine, although it's a pretty laborious workaround.
+
+**(\*)** If you're using a windows machine, pay attention to [line endings](https://github.com/hummingbird-me/hummingbird/issues/29). They can be really annoying since they call a lot of errors that seems to be random at first. Also, you might want to use `git config core.autocrlf true` to ignore CR+LF diffs in GitHub4Windows if you decide to go with that instead of using a git shell.
