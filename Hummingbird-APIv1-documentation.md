@@ -1,6 +1,8 @@
 # Hummingbird APIv1
 APIv1 is the stable Hummingbird API that is already implemented in multiple applications. Its syntax and functionality will surely not change in the future so it is recommended to use this for any long-running projects. Due to the fact that this has been around for quite a while now and hasn't gotten any bigger updates to keep its syntax stable, it might not provide all the information you need. If there's something you can't find in this docs, you might want to check out [APIv2](#)
 
+**API base:** `http://hummingbird.me/api/v1/`
+
 
 # API Endpoint overview
 ![_](http://i.imgur.com/hfX5kac.png) | Verb | Endpoint | Description | ![_](http://i.imgur.com/hfX5kac.png)
