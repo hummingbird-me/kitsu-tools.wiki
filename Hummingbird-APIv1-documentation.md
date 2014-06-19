@@ -7,15 +7,15 @@ APIv1 is the stable Hummingbird API that is already implemented in multiple appl
 # API Endpoint overview
 ![_](http://i.imgur.com/hfX5kac.png) | Verb | Endpoint | Description | ![_](http://i.imgur.com/hfX5kac.png)
 --- | --- | --- | --- | :---:
-**user:** | `POST` | `/users/authenticate` | Authenticate request to get a user's auth-token | [![Read more](http://i.imgur.com/erY7nON.png "Read more")](#post-usersauthenticate)
- | `GET` | `/users/<name>` | Get information about a specific user | [![Read more](http://i.imgur.com/erY7nON.png "Read more")](#get-usersname)
- | `GET` | `/users/<name>/feed` | Get the latest entries from a user's activity feed | [![Read more](http://i.imgur.com/erY7nON.png "Read more")](#get-usersnamefeed)
- | `GET` | `/users/<name>/favorite_anime` | Get a user's favourite anime (also included in `get/user`) | [![Read more](http://i.imgur.com/erY7nON.png "Read more")](#get-usersnamefavorite_anime)
-**library:** | `GET` | `/users/<name>/library` | Get the anime library of a specific user with all information of the listed anime | [![Read more](http://i.imgur.com/erY7nON.png "Read more")](#get-usersnamelibrary)
- | `POST` | `/libraries/<ani-slug>` | Update (or add) an entry in the user's anime library | [![Read more](http://i.imgur.com/erY7nON.png "Read more")](#post-librariesani-slug)
- | `POST` | `/libraries/<ani-slug>/remove` | Remove an entry from  the user's anime library | [![Read more](http://i.imgur.com/erY7nON.png "Read more")](#post-librariesani-slugremove)
-**anime:** | `GET` | `/anime/<slug>` | Get information about a specific anime | [![Read more](http://i.imgur.com/erY7nON.png "Read more")](#get-animeslug)
- | `GET` | `/search/anime?query=<query>` | Search for an anime, supports fuzzy search | [![Read more](http://i.imgur.com/erY7nON.png "Read more")](#get-searchanimequery)
+**user:** | `POST` | `/users/authenticate` | Authenticate request to get a user's auth-token | [»](#post-usersauthenticate)
+ | `GET` | `/users/<name>` | Get information about a specific user | [»](#get-usersname)
+ | `GET` | `/users/<name>/feed` | Get the latest entries from a user's activity feed | [»](#get-usersnamefeed)
+ | `GET` | `/users/<name>/favorite_anime` | Get a user's favourite anime (also included in `get/user`) | [»](#get-usersnamefavorite_anime)
+**library:** | `GET` | `/users/<name>/library` | Get the anime library of a specific user with all information of the listed anime | [»](#get-usersnamelibrary)
+ | `POST` | `/libraries/<ani-slug>` | Update (or add) an entry in the user's anime library | [»](#post-librariesani-slug)
+ | `POST` | `/libraries/<ani-slug>/remove` | Remove an entry from  the user's anime library | [»](#post-librariesani-slugremove)
+**anime:** | `GET` | `/anime/<slug>` | Get information about a specific anime | [»](#get-animeslug)
+ | `GET` | `/search/anime?query=<query>` | Search for an anime, supports fuzzy search | [»](#get-searchanimequery)
 
 
 # API Endpoint parameter
