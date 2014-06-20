@@ -15,7 +15,7 @@ APIv1 is the stable Hummingbird API that is already implemented in multiple appl
  | `POST` | `/libraries/<ani-slug>` | Update (or add) an entry in the user's anime library | [»](#post-librariesani-slug)
  | `POST` | `/libraries/<ani-slug>/remove` | Remove an entry from  the user's anime library | [»](#post-librariesani-slugremove)
 **anime:** | `GET` | `/anime/<slug>` | Get information about a specific anime | [»](#get-animeslug)
- | `GET` | `/search/anime?query=<query>` | Search for an anime, supports fuzzy search | [»](#get-searchanimequery)
+ | `GET` | `/search/anime?query=<query>` | Search for an anime, supports fuzzy search | [»](#get-searchanimequeryquery)
 
 
 # API Endpoint parameter
@@ -74,6 +74,6 @@ Parameter | Type | Explanation | [![Test endpoint](http://i.imgur.com/jc3LLvn.pn
 `slug` | `string` | Anime Slug, for example `log-horizon` | *required*
 
 - #### `GET` `/search/anime?query=<query>` 
-Parameter | Type | Explanation | [![Test endpoint](http://i.imgur.com/jc3LLvn.png "Test endpoint")](http://hummingbird.me/api/v1/search/anime/log-horizon)
+Parameter | Type | Explanation | [![Test endpoint](http://i.imgur.com/jc3LLvn.png "Test endpoint")](http://hummingbird.me/api/v1/search/anime?query=log-horizon)
 --- | --- | --- | --- | ---
 `query` | `string` | Search query, supports fuzzy search. | *required*
