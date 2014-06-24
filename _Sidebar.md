@@ -3,7 +3,9 @@
 › [Contributing](https://github.com/hummingbird-me/hummingbird#contributing)
 
 **Api Documentation**  
-› [API v1](https://github.com/hummingbird-me/hummingbird/wiki/Hummingbird-APIv1-documentation)
+› [API Reference](https://github.com/hummingbird-me/hummingbird/wiki/API-Reference)  
+› **V1**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/API-v1-Methods), [Structures](https://github.com/hummingbird-me/hummingbird/wiki/API-v1-Structures)  
+› **V2**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/API-v2-Methods), [Structures](https://github.com/hummingbird-me/hummingbird/wiki/API-v2-Structures)
 
 **Local Setup**  
 › [OS X](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#os-x)  
