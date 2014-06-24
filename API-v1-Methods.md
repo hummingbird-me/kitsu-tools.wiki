@@ -123,7 +123,7 @@ This method requires authentication.
 #### Parameters
 
 - **`id`** *(required)* Can be an anime ID or slug.
-- **`auth_token`** *(required)* [User authentication](#) token.
+- **`auth_token`** *(required)* [User authentication](#user--authenticate) token.
 
 #### Response
 
