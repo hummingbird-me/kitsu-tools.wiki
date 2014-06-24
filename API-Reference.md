@@ -22,15 +22,16 @@ This is the stable API that is already implemented in many applications. It is r
     - [Get activity feed](API-v1-Methods#user--get-activity-feed)
     - [Get favorite anime](API-v1-Methods#user--get-favorite-anime)
 
-### [Structures](#)
+### [Structures](API-v1-Structures)
 
-- [Anime object](#)
-- [Library entry object](#)
-- [Favorite object](#)
-- [User object](#)
-- [User object (mini)](#)
-- [Story object](#)
-- [Substory object](#)
+- [Anime object](API-v1-Structures#anime-object)
+- [Library entry object](API-v1-Structures#library-entry-object)
+- [Library entry rating object](API-v1-Structures#library-entry-rating-object)
+- [Favorite object](API-v1-Structures#favorite-object)
+- [User object](API-v1-Structures#user-object)
+- [User object (mini)](API-v1-Structures#user-object-mini)
+- [Story object](API-v1-Structures#story-object)
+- [Substory object](API-v1-Structures#substory-object)
 
 ## API v2
 
