@@ -44,7 +44,7 @@ If omitted, `canonical` will be used.
 
 Returns `200 OK` if succeeds, `500 Internal Server Error` otherwise.
 
-Returns an [anime object](#). `title` and `alternate_title` values depend on `title_language_preference` parameter.
+Returns an [anime object](API-v1-Structures#anime-object). `title` and `alternate_title` values depend on `title_language_preference` parameter.
 
 ## Anime – Search by title
 
@@ -60,7 +60,7 @@ Supports fuzzy search.
 
 Returns `200 OK`.
 
-Returns an array of [anime objects](#), without genres. The array can be empty.
+Returns an array of [anime objects](API-v1-Structures#anime-object), without genres. The array can be empty.
 
 ## Library – Get all entries
 
@@ -77,7 +77,7 @@ If omitted, results will include all statuses.
 
 Returns `200 OK` if succeeds, **Invalid JSON Object** otherwise.
 
-Returns an array of [library entry objects](#), without genres. The array can be empty.
+Returns an array of [library entry objects](API-v1-Structures#library-entry-object), without genres. The array can be empty.
 
 ## Library – Add/Update entry
 
@@ -112,7 +112,7 @@ If used along with `episodes_watched`, provided value will be incremented.
 
 Returns `200 OK` or `201 Created` if succeeds, `401 Unauthorized` if authentication token is invalid, `500 Internal Server Error` or **Invalid JSON Object** otherwise.
 
-Returns a [library entry object](#).
+Returns a [library entry object](API-v1-Structures#library-entry-object).
 
 ## Library – Remove entry
 
@@ -161,7 +161,7 @@ Returns user's authentication token as a JSON string (i.e. in double quotes). Th
 
 Returns `200 OK` if succeeds, **Invalid JSON Object** otherwise.
 
-Returns a [user object](#).
+Returns a [user object](API-v1-Structures#user-object).
 
 ## User – Get activity feed
 
@@ -175,7 +175,7 @@ Returns a [user object](#).
 
 Returns `200 OK` if succeeds, **Invalid JSON Object** otherwise.
 
-Returns an array of [story objects](#).
+Returns an array of [story objects](API-v1-Structures#story-object).
 
 ## User – Get favorite anime
 
@@ -189,4 +189,4 @@ Returns an array of [story objects](#).
 
 Returns `200 OK` if succeeds, `500 Internal Server Error` otherwise.
 
-Returns an array of [anime objects](#). Each anime object will additionally include `fav_rank` and `fav_id` values. See [favorite object](#) for more information.
+Returns an array of [anime objects](API-v1-Structures#anime-object). Each anime object will additionally include `fav_rank` and `fav_id` values. See [favorite object](API-v1-Structures#favorite-object) for more information.
