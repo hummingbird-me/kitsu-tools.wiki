@@ -1,5 +1,7 @@
 **Warning:** API v2 is under development and subject to change. Use at your own risk!
 
+This document lists the objects returned by [API v2 methods](API-v2-Methods).
+
 ### Overview
 
 - [Anime object](#anime-object)
