@@ -27,7 +27,7 @@
 * Install bundle via `bundle install` (You might need to add some dependencies, just follow the instructions it gives you)
 * `bundle exec foreman start`
  * *If `redis`outputs an error while starting the bundle, navigate to `/var/log/redis` and check the log file via `tail r...` (autocomplete). It contains further instructions on how to solve the issue*
- * *If `unicorn`failed starting `postgresql` with the error `no password supplied`, edit the `/etc/postgresql/9.2/main/pg_hba.conf` and replace the `peer` / `md5` in every uncommented line with `trust`*
+ * *If `unicorn`failed starting `postgresql` with the error `no password supplied`, edit the `/etc/postgresql/9.2/main/pg_hba.conf` and replace the `peer` / `md5` in every uncommented line with `trust`, then reload the config by executing `select pg_reload_conf();` from the database prompt*
 * You can now access your local Hummingbird copy via `localhost:3000`
  * If the page itself displays database errors, check your user permissions
  * Alternatively just `ALTER USER yourname WITH SUPERUSER` to bypass security
