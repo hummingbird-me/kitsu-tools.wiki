@@ -7,7 +7,7 @@ $ bundle exec rake db:create db:structure:load
 ```
 
 ## Gaining administrator access
-Create an account with one of the [staff emails](https://github.com/hummingbird-me/hummingbird/blob/master/app/models/user.rb#L200-L209).  The confirmation email should be automatically opened in your default browser; if this fails, you can find it in `tmp/letter_opener`.
+Create an account with one of the [staff emails](https://github.com/hummingbird-me/hummingbird/blob/master/app/models/user.rb#L196-L205).  The confirmation email should be automatically opened in your default browser; if this fails, you can find it in `tmp/letter_opener`.
 
 ## Filling the database
 Go to `/kotodama` and enter id numbers from MyAnimeList into the "MAL Import" section to have them created automatically.  Some of the ones with lots of characters and voice actors may time out: if this happens, you can use `bundle exec rails console` and run the following:
