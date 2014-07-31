@@ -1,6 +1,6 @@
 # Hummingbird
 **General**  
-› [Contributing](https://github.com/hummingbird-me/hummingbird#contributing)  
+› [Contributing](https://github.com/hummingbird-me/hummingbird/blob/master/CONTRIBUTING.md)  
 › [Filling the Database](https://github.com/hummingbird-me/hummingbird/wiki/Create-Your-Own-Database-Dump)
 
 **API Usage**  
