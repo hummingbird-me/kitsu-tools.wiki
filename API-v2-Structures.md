@@ -11,7 +11,7 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
 - `id`
 - `slug`
 - `canonical_title`
-- `english_title`
+- `english_title` Can be emmpty
 - `romaji_title`
 - `synopsis` Can be empty.
 - `poster_image` URL to poster image.
