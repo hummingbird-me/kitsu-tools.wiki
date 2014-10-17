@@ -102,6 +102,8 @@ Setting it to the current value or `0` will remove the rating.
 Can be one of `0`, `0.5`, `1`, `1.5`, `2`, `2.5`, `3`, `3.5`, `4`, `4.5`, `5`.  
 Setting it to `0` will remove the rating.
 This should be used instead of `rating` if you don't want to unset the rating when setting it to its current value.
+- **`rewatching`** *(optional)* 
+Can be true or false.
 - **`rewatched_times`** *(optional)* Number of rewatches.  
 Can be `0` or above.
 - **`notes`** *(optional)* Personal notes.
