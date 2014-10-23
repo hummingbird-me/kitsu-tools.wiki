@@ -4,7 +4,7 @@
 * Install Ruby 2.1.2 using RVM: https://rvm.io/rvm/install
 * Using Homebrew install the following packages: `git`, `curl`, `v8`, `redis`
 * Install Postgres.app: http://postgresapp.com/
-* Load a database dump from [*link coming soon*]
+* Load a database dump from [*currently not available*] (See [Filling the Database](https://github.com/hummingbird-me/hummingbird/wiki/Create-Your-Own-Database-Dump) for creating your own database.)
 * `cd hummingbird && bundle install`
 * `bundle exec foreman start`
 
@@ -22,7 +22,7 @@
 * Create a new database user for your user with
  * `psql -U postgres` to access the prompt
  * `CREATE USER username`
-* Get a database dump from [*link coming soon*] and load it via `pg_restore -U username -d dbname dumpfile`
+* Get a database dump from [*currently not available*] and load it via `pg_restore -U username -d dbname dumpfile` (See [Filling the Database](https://github.com/hummingbird-me/hummingbird/wiki/Create-Your-Own-Database-Dump) for creating your own database.)
 * Navigate to your shared folder and get a copy of Hummingbird via `git clone https://github.com/hummingbird-me/hummingbird.git`
 * Install bundle via `bundle install` (You might need to add some dependencies, just follow the instructions it gives you)
 * `bundle exec foreman start`
