@@ -24,6 +24,8 @@ Can be one of `Not Yet Aired`, `Currently Airing`, `Finished Airing`.
 - **`cover_image`** URL to poster image.
 - **`synopsis`** Can be empty.
 - **`show_type`** Can be one of `TV`, `Movie`, `OVA`, `ONA`, `Special`, `Music`.
+- **`started_airing`** Date in `YYYY-MM-DD` format.
+- **`finished_airing`** Date in `YYYY-MM-DD` format.
 - **`genres`** Array of genres. Omitted in some cases.
 
 ```json
@@ -31,13 +33,15 @@ Can be one of `Not Yet Aired`, `Currently Airing`, `Finished Airing`.
   "id": 7622,
   "slug": "log-horizon",
   "status": "Finished Airing",
-  "url": "http://hummingbird.me/anime/log-horizon",
+  "url": "https://hummingbird.me/anime/log-horizon",
   "title": "Log Horizon",
   "alternate_title": "",
   "episode_count": 25,
-  "cover_image": "http://static.hummingbird.me/anime/poster_images/000/007/622/large/b0012149_5229cf3c7f4ee.png?1385352364",
+  "cover_image": "https://static.hummingbird.me/anime/poster_images/000/007/622/large/b0012149_5229cf3c7f4ee.jpg?1408461927",
   "synopsis": "The story begins when 30,000 Japanese gamers are trapped in the fantasy online game world Elder Tale. What was once a sword-and-sorcery world is now the real world. The main lead Shiroe attempts to survive with his old friend Naotsugu and the beautiful assassin Akatsuki.\r\n(Source: ANN)",
   "show_type": "TV",
+  "started_airing": "2013-10-05",
+  "finished_airing": "2014-03-22",
   "genres": [
     { "name": "Action" },
     { "name": "Adventure" },
@@ -53,6 +57,7 @@ Can be one of `Not Yet Aired`, `Currently Airing`, `Finished Airing`.
 - **`id`** *(should be ignored)*
 - **`episodes_watched`** Last watched episode number.
 - **`last_watched`** Date and time in ISO 8601 format.
+- **`updated_at`** Date and time in ISO 8601 format.
 - **`rewatched_times`**
 - **`notes`** Personal notes.
 - **`notes_present`** Boolean value that defines if `notes` is available.
@@ -68,6 +73,7 @@ Can be one of `currently-watching`, `plan-to-watch`, `completed`, `on-hold`, `dr
   "id": 5593549,
   "episodes_watched": 20,
   "last_watched": "2014-06-20T05:31:27.074Z",
+  "updated_at": "2014-08-18T16:04:05.383Z",
   "rewatched_times": 0,
   "notes": "",
   "notes_present": false,
