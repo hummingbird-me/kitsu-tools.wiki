@@ -21,11 +21,14 @@ Can be one of `Not Yet Aired`, `Currently Airing`, `Finished Airing`.
 - **`title`** Main title.
 - **`alternate_title`** Alternative title. Can be empty.
 - **`episode_count`** Total number of episodes.
+- **`episode_length`** Length of an episode in minutes.
 - **`cover_image`** URL to poster image.
 - **`synopsis`** Can be empty.
 - **`show_type`** Can be one of `TV`, `Movie`, `OVA`, `ONA`, `Special`, `Music`.
 - **`started_airing`** Date in `YYYY-MM-DD` format.
 - **`finished_airing`** Date in `YYYY-MM-DD` format.
+- **`community_rating`** Can be a number between `0.0` and `5.0`.
+- **`age_rating`** Can be one of `G`, `PG`, `PG13`, `R17+`, `R18+`.
 - **`genres`** Array of genres. Omitted in some cases.
 
 ```json
@@ -37,11 +40,14 @@ Can be one of `Not Yet Aired`, `Currently Airing`, `Finished Airing`.
   "title": "Log Horizon",
   "alternate_title": "",
   "episode_count": 25,
+  "episode_length": 25,
   "cover_image": "https://static.hummingbird.me/anime/poster_images/000/007/622/large/b0012149_5229cf3c7f4ee.jpg?1408461927",
   "synopsis": "The story begins when 30,000 Japanese gamers are trapped in the fantasy online game world Elder Tale. What was once a sword-and-sorcery world is now the real world. The main lead Shiroe attempts to survive with his old friend Naotsugu and the beautiful assassin Akatsuki.\r\n(Source: ANN)",
   "show_type": "TV",
   "started_airing": "2013-10-05",
   "finished_airing": "2014-03-22",
+  "community_rating": 4.16741419054807,
+  "age_rating": "PG13",
   "genres": [
     { "name": "Action" },
     { "name": "Adventure" },
