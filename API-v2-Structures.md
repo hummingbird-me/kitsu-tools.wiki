@@ -17,8 +17,8 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
 - `poster_image` URL to poster image.
 - `genres` An array of genres.
 - `type` Can be one of `TV`, `Movie`, `OVA`, `ONA`, `Special`, `Music`.
-- `started_airing` Date in `YYYY-MM-DD` format.
-- `finished_airing` Date in `YYYY-MM-DD` format.
+- `started_airing_date` Date in `YYYY-MM-DD` format.
+- `finished_airing_date` Date in `YYYY-MM-DD` format.
 - `screencaps` An array of image URLs.
 - `youtube_trailer_id`
 - `community_rating` Can be a number between `0.0` and `5.0`.
@@ -28,34 +28,36 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
 
 ```json
 {
-  "id": 21,
-  "slug": "neon-genesis-evangelion",
-  "canonical_title": "Neon Genesis Evangelion",
-  "english_title": "Neon Genesis Evangelion",
-  "romaji_title": "Shinseiki Evangelion",
-  "synopsis": "In the year 2015, the Angels, huge, tremendously powerful, alien war machines, appear in Tokyo for the second time. The only hope for Mankind's survival lies in the Evangelion, a humanoid fighting machine developed by NERV, a special United Nations agency. Capable of withstanding anything the Angels can dish out, the Evangelion's one drawback lies in the limited number of people able to pilot them. Only a handful of teenagers, all born fourteen years ago, nine months after the Angels first appeared, are able to interface with the Evangelion. One such teenager is Shinji Ikari, whose father heads the NERV team that developed and maintains the Evangelion. Thrust into a maelstrom of battle and events that he does not understand, Shinji is forced to plumb the depths of his own inner resources for the courage and strength to not only fight, but to survive, or risk losing everything. \r\n(Source: AniDB)",
-  "poster_image": "http://static.hummingbird.me/anime/poster_images/000/000/021/large/NGEHB.jpg?1389915305",
-  "genres": [
-    "Action",
-    "Drama",
-    "Sci-Fi",
-    "Psychological",
-    "Dementia",
-    "Mecha"
-  ],
-  "type": "TV",
-  "started_airing": "1995-10-03",
-  "finished_airing": "1996-03-27",
-  "screencaps": [
-    "http://static.hummingbird.me/gallery_images/images/000/003/349/thumb/3349.png?1375601283",
-    "http://static.hummingbird.me/gallery_images/images/000/003/350/thumb/3350.png?1375601284",
-    "http://static.hummingbird.me/gallery_images/images/000/003/351/thumb/3351.png?1375601286",
-    "http://static.hummingbird.me/gallery_images/images/000/003/352/thumb/3352.png?1375601287"
-  ],
-  "youtube_trailer_id": "7asS4G6sXGU",
-  "community_rating": 4.15641150201164,
-  "age_rating": "R17+",
-  "episode_count": 26,
-  "episode_length": 24
-}
-```
+  "anime": {
+    "id": 6589,
+    "slug": "sword-art-online",
+    "canonical_title": "Sword Art Online",
+    "synopsis": "In the near future, a Virtual Reality Massive Multiplayer Online Role-Playing Game (VRMMORPG) called Sword Art Online has been released where players control their avatars with their bodies using a piece of technology called Nerve Gear. One day, players discover they cannot log out, as the game creator is holding them captive unless they reach the 100th floor of the game's tower and defeat the final boss. However, if they die in the game, they die in real life. Their struggle for survival starts now...\r\n(Source: Crunchyroll)",
+    "started_airing_date": "2012-07-08",
+    "finished_airing_date": "2012-12-23",
+    "youtube_video_id": "Wv8u5bY8Now",
+    "age_rating": "PG13",
+    "episode_count": 25,
+    "episode_length": 23,
+    "english_title": null,
+    "romaji_title": "Sword Art Online",
+    "poster_image": "https://static.hummingbird.me/anime/poster_images/000/006/589/large/6589.jpg?1408458818",
+    "type": "TV",
+    "community_rating": 3.77640041890572,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Romance",
+      "Game"
+    ],
+    "screencaps": [
+      "https://static.hummingbird.me/gallery_images/images/000/004/232/thumb/4232.jpg?1375602398",
+      "https://static.hummingbird.me/gallery_images/images/000/004/233/thumb/4233.jpg?1375602400",
+      "https://static.hummingbird.me/gallery_images/images/000/004/234/thumb/4234.jpg?1375602401",
+      "https://static.hummingbird.me/gallery_images/images/000/004/235/thumb/4235.jpg?1375602402",
+      "https://static.hummingbird.me/gallery_images/images/000/004/236/thumb/4236.png?1375602403",
+      "https://static.hummingbird.me/gallery_images/images/000/004/237/thumb/4237.jpg?1375602404"
+    ]
+  }
+}```
