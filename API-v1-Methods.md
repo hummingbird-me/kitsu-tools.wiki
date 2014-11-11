@@ -1,6 +1,6 @@
 All requests are to be made to the following base URL, followed by an endpoint and appropriate parameters:
 
-NOTE: As of [dfd15a2](https://github.com/hummingbird-me/hummingbird/commit/dfd15a2474fe639c78c800ec3cb02822a762a57e), the URL begins with *https* and not *http*.
+**Note**: As of [dfd15a2](https://github.com/hummingbird-me/hummingbird/commit/dfd15a2474fe639c78c800ec3cb02822a762a57e), the URL begins with *https* and not *http*.
 
     https://hummingbird.me/api/v1
 
