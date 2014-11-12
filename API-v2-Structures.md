@@ -10,13 +10,13 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
 
 - `id`
 - `slug`
-- `canonical_title`
-- `english_title` Can be empty
-- `romaji_title`
+- `canonical`
+- `english` Can be empty
+- `romaji`
 - `synopsis` Can be empty.
 - `poster_image` URL to poster image.
 - `genres` An array of genres.
-- `type` Can be one of `TV`, `Movie`, `OVA`, `ONA`, `Special`, `Music`.
+- `show_type` Can be one of `TV`, `Movie`, `OVA`, `ONA`, `Special`, `Music`.
 - `started_airing_date` Date in `YYYY-MM-DD` format.
 - `finished_airing_date` Date in `YYYY-MM-DD` format.
 - `screencaps` An array of image URLs.
@@ -30,8 +30,12 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
 {
   "anime": {
     "id": 6589,
+    "titles": {
+        "canonical": "Sword Art Online",
+        "english": "",
+        "romaji": "Sword Art Online"
+    },
     "slug": "sword-art-online",
-    "canonical_title": "Sword Art Online",
     "synopsis": "In the near future, a Virtual Reality Massive Multiplayer Online Role-Playing Game (VRMMORPG) called Sword Art Online has been released where players control their avatars with their bodies using a piece of technology called Nerve Gear. One day, players discover they cannot log out, as the game creator is holding them captive unless they reach the 100th floor of the game's tower and defeat the final boss. However, if they die in the game, they die in real life. Their struggle for survival starts now...\r\n(Source: Crunchyroll)",
     "started_airing_date": "2012-07-08",
     "finished_airing_date": "2012-12-23",
@@ -39,10 +43,8 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
     "age_rating": "PG13",
     "episode_count": 25,
     "episode_length": 23,
-    "english_title": null,
-    "romaji_title": "Sword Art Online",
+    "show_type": "TV",
     "poster_image": "https://static.hummingbird.me/anime/poster_images/000/006/589/large/6589.jpg?1408458818",
-    "type": "TV",
     "community_rating": 3.77640041890572,
     "genres": [
       "Action",
@@ -60,4 +62,4 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
       "https://static.hummingbird.me/gallery_images/images/000/004/237/thumb/4237.jpg?1375602404"
     ]
   }
-}```
+}
