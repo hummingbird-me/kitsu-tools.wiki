@@ -5,6 +5,7 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
 ### Overview
 
 - [Anime object](#anime-object)
+- [Gallery Image object](#gallery-image-object)
 
 ## Anime object
 
@@ -19,7 +20,7 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
 - `show_type` Can be one of `TV`, `Movie`, `OVA`, `ONA`, `Special`, `Music`.
 - `started_airing_date` Date in `YYYY-MM-DD` format.
 - `finished_airing_date` Date in `YYYY-MM-DD` format.
-- `screencaps` An array of image URLs.
+- `gallery_images` An array of [gallery image objects](#gallery-image-object).
 - `youtube_trailer_id`
 - `community_rating` Can be a number between `0.0` and `5.0`.
 - `age_rating` Can be one of `G`, `PG`, `PG13`, `R17+`, `R18+`.
@@ -53,13 +54,20 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
       "Romance",
       "Game"
     ],
-    "screencaps": [
-      "https://static.hummingbird.me/gallery_images/images/000/004/232/thumb/4232.jpg?1375602398",
-      "https://static.hummingbird.me/gallery_images/images/000/004/233/thumb/4233.jpg?1375602400",
-      "https://static.hummingbird.me/gallery_images/images/000/004/234/thumb/4234.jpg?1375602401",
-      "https://static.hummingbird.me/gallery_images/images/000/004/235/thumb/4235.jpg?1375602402",
-      "https://static.hummingbird.me/gallery_images/images/000/004/236/thumb/4236.png?1375602403",
-      "https://static.hummingbird.me/gallery_images/images/000/004/237/thumb/4237.jpg?1375602404"
-    ]
+    "gallery_images": [ *omitted* ]
   }
+}
+```
+
+## Gallery Image object
+
+- `id`
+- `thumb`
+- `original`
+
+```json
+{
+ "id": 4232,
+ "thumb": "https://static.hummingbird.me/gallery_images/images/000/004/232/thumb/4232.jpg?1375602398",
+ "original": "https://static.hummingbird.me/gallery_images/images/000/004/232/original/4232.jpg?1375602398"
 }
