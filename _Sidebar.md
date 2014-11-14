@@ -6,7 +6,7 @@
 **API Usage**  
 › [API Reference](https://github.com/hummingbird-me/hummingbird/wiki/API-Reference)  
 › **V1**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/API-v1-Methods), [Structures](https://github.com/hummingbird-me/hummingbird/wiki/API-v1-Structures)  
-› **V2**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/API-v2-Methods), [Structures](https://github.com/hummingbird-me/hummingbird/wiki/API-v2-Structures) 
+› **V2**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/API-v2-Methods), [Structures](https://github.com/hummingbird-me/hummingbird/wiki/API-v2-Structures)  
 › **Forum**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/Forum-API-Methods)
 
 **Local Setup**  
