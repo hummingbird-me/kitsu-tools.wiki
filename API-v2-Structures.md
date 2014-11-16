@@ -5,6 +5,7 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
 ### Overview
 
 - [Anime object](#anime-object)
+- [Anime Episode object](#anime-episode-object)
 - [Gallery Image object](#gallery-image-object)
 
 ## Anime object
@@ -85,20 +86,6 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
 }
 ```
 
-## Gallery Image object
-
-- `id`
-- `thumb`
-- `original`
-
-```json
-{
- "id": 4232,
- "thumb": "https://static.hummingbird.me/gallery_images/images/000/004/232/thumb/4232.jpg?1375602398",
- "original": "https://static.hummingbird.me/gallery_images/images/000/004/232/original/4232.jpg?1375602398"
-}
-```
-
 ## Anime Episode object
 
 - `id`
@@ -116,5 +103,19 @@ This document lists the objects returned by [API v2 methods](API-v2-Methods).
    "airdate":null,
    "number":1,
    "season_number":1
+}
+```
+
+## Gallery Image object
+
+- `id`
+- `thumb`
+- `original`
+
+```json
+{
+ "id": 4232,
+ "thumb": "https://static.hummingbird.me/gallery_images/images/000/004/232/thumb/4232.jpg?1375602398",
+ "original": "https://static.hummingbird.me/gallery_images/images/000/004/232/original/4232.jpg?1375602398"
 }
 ```
