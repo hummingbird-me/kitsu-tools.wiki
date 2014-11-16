@@ -14,14 +14,18 @@ Method | Endpoint | Usage
 :-----:|----------|------
 `GET` | `/anime/{id}` | [Get metadata by ID](#anime--get-metadata-by-id)
 
-## Anime – Get metadata by ID
+## Anime – Get metadata by ID or MAL-ID
 
     GET /anime/{id}
+    GET /anime/myanimelist:{malid}
 
 #### Parameters
 
-- **`id`** *(required)*  
+- **`id`** *(optional)*  
 Can be an anime ID or slug.
+
+- **`malid`** *(optional)*  
+A MyAnimeList-ID.
 
 #### Response
 
