@@ -9,11 +9,11 @@
 * `bundle exec foreman start`
 
 # Linux
-
+(this guide is written primarily for Ubuntu and derivatives)
 1. Set up the PGDG apt repository http://www.postgresql.org/about/news/1432/
 * Add the Postgresql package repository via `sudo add-apt-repository ppa:pitti/postgresql`
-* Update packagelist via `sudo apt-get update`
-* Install the needed packages via `sudo apt-get install vim ntp curl build-essential git libcurl4-openssl-dev libmysqlclient-dev libreadline-dev libssl-dev libxml2-dev libxslt1-dev zlib1g-dev libpq-dev libpq5 python-psycopg2 pgdg-keyring postgresql-9.2 postgresql-contrib-9.2`
+* Update packagelist via `sudo apt update`
+* Install the needed packages via `sudo apt install vim ntp curl build-essential git libcurl4-openssl-dev libmysqlclient-dev libreadline-dev libssl-dev libxml2-dev libxslt1-dev zlib1g-dev libpq-dev libpq5 python-psycopg2 pgdg-keyring postgresql-9.2 postgresql-contrib-9.2`
 * Install RVM via `\curl -L https://get.rvm.io | bash -s stable --ruby=2.1.2`
  * Check the current ruby version via `ruby -v`, if it's not set to 2.1.2, try the following
   * *Use `rvm use 2.1.2`. If it's not working, you first need to install this ruby.*
