@@ -15,7 +15,7 @@ Go to `/kotodama` and enter id numbers from MyAnimeList into the "MAL Import" se
 ```ruby
 require 'mal_import'
 
-Anime.create_or_update_from_hash MALImport.new(:anime, 123456)
+Anime.create_or_update_from_hash MALImport.new(:anime, 123456).metadata
 ```
 If you want to import Manga, replace all the "anime" with "manga" in that line.
 
