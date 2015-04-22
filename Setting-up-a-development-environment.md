@@ -2,9 +2,12 @@
 
 1. Install Homebrew: http://brew.sh/
 * Install Ruby 2.1.3 using RVM: https://rvm.io/rvm/install
-* Using Homebrew install the following packages: `git`, `curl`, `v8`, `redis`
+* Using Homebrew install the following packages: `git`, `curl`, `v8`, `redis`, `imagemagick`
 * Install Postgres.app: http://postgresapp.com/
-* Load a database dump from [*currently not available*]. 
+* Load a database dump from [*currently not available*] however database structure can be found at db/structure.sql. Open a psql console and type:
+* `CREATE DATABASE hummingbird_development;`
+* psql hummingbird_development < db/structure.sql
+* then :
 * `cd hummingbird && bundle install`
 * `bundle exec foreman start`
 
