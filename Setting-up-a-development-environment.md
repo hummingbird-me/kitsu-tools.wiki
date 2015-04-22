@@ -6,7 +6,7 @@
 * Install Postgres.app: http://postgresapp.com/
 * Load a database dump from [*currently not available*] however database structure can be found at db/structure.sql. Open a psql console and type:
 * `CREATE DATABASE hummingbird_development;`
-* psql hummingbird_development < db/structure.sql
+* `psql hummingbird_development < db/structure.sql`
 * then :
 * `cd hummingbird && bundle install`
 * `bundle exec foreman start`
