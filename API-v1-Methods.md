@@ -62,7 +62,7 @@ Supports fuzzy search.
 
 Returns `200 OK`.
 
-Returns an array of [anime objects](API-v1-Structures#anime-object), without `genres`. The array can be empty. Results are limited to 5 anime objects.
+Returns an array of [anime objects](API-v1-Structures#anime-object). The array can be empty. Results are limited to 7 anime objects.
 
 ## Library – Get all entries
 
@@ -79,7 +79,7 @@ If omitted, results will include all statuses.
 
 Returns `200 OK` if succeeds, **Invalid JSON Object** otherwise.
 
-Returns an array of [library entry objects](API-v1-Structures#library-entry-object), without `genres`. The array can be empty.
+Returns an array of [library entry objects](API-v1-Structures#library-entry-object). The array can be empty.
 
 ## Library – Add/Update entry
 
