@@ -14,6 +14,7 @@ This document lists the objects returned by [API v1 methods](API-v1-Methods).
 ## Anime object
 
 - **`id`**
+- **`mal_id`** MyAnimeList ID.
 - **`slug`**
 - **`status`** Airing status.  
 Can be one of `Not Yet Aired`, `Currently Airing`, `Finished Airing`.
@@ -29,11 +30,12 @@ Can be one of `Not Yet Aired`, `Currently Airing`, `Finished Airing`.
 - **`finished_airing`** Date in `YYYY-MM-DD` format.
 - **`community_rating`** Can be a number between `0.0` and `5.0`.
 - **`age_rating`** Can be one of `G`, `PG`, `PG13`, `R17+`, `R18+`.
-- **`genres`** Array of genres. Omitted in some cases.
+- **`genres`** Array of genres.
 
 ```json
 {
   "id": 7622,
+  "mal_id": 17265,
   "slug": "log-horizon",
   "status": "Finished Airing",
   "url": "https://hummingbird.me/anime/log-horizon",
@@ -71,7 +73,7 @@ Can be one of `Not Yet Aired`, `Currently Airing`, `Finished Airing`.
 Can be one of `currently-watching`, `plan-to-watch`, `completed`, `on-hold`, `dropped`.
 - **`private`** Boolean value that defines if the entry is hidden from public view.
 - **`rewatching`** Boolean value to set rewatching status.
-- **`anime`** [Anime object](#anime-object), without `genres`.
+- **`anime`** [Anime object](#anime-object).
 - **`rating`** [Library entry rating object](#library-entry-rating-object).
 
 ```json
