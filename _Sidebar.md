@@ -11,5 +11,5 @@
 
 **Local Setup**  
 › [OS X](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#os-x)  
-› [Linux](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#linux)  
+› [Linux](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#ubuntudebian-linux)  
 › [Windows](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#windows)  
