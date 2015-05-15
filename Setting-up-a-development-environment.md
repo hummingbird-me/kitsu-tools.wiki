@@ -73,7 +73,7 @@
 2. Install `ember-cli` and `bower` from NPM with `npm install -g ember-cli bower`
 3. Run `bundle install` in the project root
 4. Run `bundle exec rake db:create db:structure:load db:seed` in the project root
-5. Download the database dump (TODO: add db dump)
+5. Download the [database dump](https://slack-files.com/T025CNWM0-F04TCL9QX-42e5a92d04) and load it in by running `psql -d hummingbird_development < dump.sql` — if there's errors, ask in the Slack chat, we may need to update it.
 6. `cd frontend` and run `npm install` and `bower install` (npm especially can take a while to run — I suggest grabbing a snack while it runs)
 7. Start the server with `bundle exec foreman start`
 8. Open `http://localhost:3000/` in your browser (it may show nothing, mash reload if that happens)
