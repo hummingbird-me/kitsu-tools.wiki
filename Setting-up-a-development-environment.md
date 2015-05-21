@@ -20,7 +20,7 @@
     ```
     $ sudo apt-get install curl build-essential git libcurl4-openssl-dev libreadline-dev \
                            libssl-dev libxml2-dev libxslt1-dev zlib1g-dev libpq-dev libpq5 \
-                           python-psycopg2 pgdg-keyring postgresql postgresql-contrib
+                           python-psycopg2 pgdg-keyring postgresql postgresql-contrib npm
     ```
 4. Install RVM:
 
