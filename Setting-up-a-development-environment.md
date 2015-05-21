@@ -12,7 +12,7 @@
 2. Add the Postgresql package repository:
 
     ```
-    $ sudo add-apt-repository ppa:pitti/postgresql
+    $ echo "deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main" | sudo tee -a /etc/apt/sources.list.d/pgdg.list
     $ sudo apt-get update
     ```
 3. Install the dependencies:
@@ -20,7 +20,7 @@
     ```
     $ sudo apt-get install curl build-essential git libcurl4-openssl-dev libreadline-dev \
                            libssl-dev libxml2-dev libxslt1-dev zlib1g-dev libpq-dev libpq5 \
-                           python-psycopg2 pgdg-keyring postgresql-9.2 postgresql-contrib-9.2
+                           python-psycopg2 pgdg-keyring postgresql postgresql-contrib
     ```
 4. Install RVM:
 
