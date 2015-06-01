@@ -10,7 +10,7 @@
 › **Forum**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/Forum-API-Methods)
 
 **Local Setup**  
-› [Docker](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#docker-recommended)
+› [Docker](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#docker-recommended)  
 › [OS X](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#os-x)  
 › [Linux](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#ubuntudebian-linux)  
 › [Windows](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#windows)  
