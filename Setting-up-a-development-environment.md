@@ -1,4 +1,32 @@
+# Docker (Recommended)
+
+1. Install [Docker](https://docs.docker.com/installation/) and [docker-compose](https://docs.docker.com/compose/install/)
+3. Build the containers:
+
+    ```bash
+    $ docker-compose build
+    ```
+4. Start the application:
+
+    ```bash
+    $ docker-compose up web
+    ```
+5. Find the port for the application:
+ * On Linux with local Docker:
+
+   ```bash
+   $ xdg-open http://localhost:$(docker-compose port web 3000 | cut -d':' -f2)
+   ```
+  * On OSX with boot2docker:
+
+    ```bash
+    $ open http://$(boot2docker ip):$(docker-compose port web 3000 | cut -d':' -f2)
+    ```
+
+If the dependencies change you will need to re-build the container, but otherwise your changes should propagate instantly.
+
 # OS X
+**Note:** *We recommend trying boot2docker with the Docker instructions before you try this.*
 
 1. Install [Homebrew](http://brew.sh/)
 2. Install Ruby 2.1.3 (we recommend using [RVM](https://rvm.io/rvm/install))
@@ -11,25 +39,25 @@
 1. Set up the PGDG apt repository using [their instructions](https://wiki.postgresql.org/wiki/Apt)
 2. Add the Postgresql package repository:
 
-    ```
+    ```bash
     $ echo "deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main" | sudo tee -a /etc/apt/sources.list.d/pgdg.list
     $ sudo apt-get update
     ```
 3. Install the dependencies:
 
-    ```
+    ```bash
     $ sudo apt-get install curl build-essential git libcurl4-openssl-dev libreadline-dev \
                            libssl-dev libxml2-dev libxslt1-dev zlib1g-dev libpq-dev libpq5 \
                            python-psycopg2 pgdg-keyring postgresql postgresql-contrib
     ```
 4. Install RVM:
 
-    ```
+    ```bash
     curl -L https://get.rvm.io | bash -s stable --ruby=2.1.3
     ```
 6. Create a new database user for your user with:
 
-   ```
+   ```bash
    $ echo 'CREATE USER username' | psql -U postgres
    ```
 7. Jump to "General Instructions"
@@ -49,8 +77,9 @@
   * *Install Guest module via `sh VBoxLinuxAdditions.run`*
 8. Select `Edit > Shared folders` in the VirtualBox Overview and click the **+** icon to add a new shared folder
 9. Mount your shared folder in Linux by running the following in a terminal:
-    ```
-    sudo mount -t vboxsf name-of-the-folder path-to-folder-on-vm
+
+    ```bash
+    $ sudo mount -t vboxsf name-of-the-folder path-to-folder-on-vm
     ```
 10. Jump to "Linux Instructions" and come back when you're done with those *and* the "General Instructions"
 11. Add your VM to your hosts file so you can access it at `hummingbird.dev`
