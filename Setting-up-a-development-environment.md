@@ -18,8 +18,7 @@
 	* Type this in terminal:
 
 		```bash
-		$ open ~/.bashrc (this will open it up in notepad or your default program)
-		$ nano ~/.bashrc (this will open it up in a console editor)
+		echo 'eval "$(docker-machine env docker-machine-dev)"' >> ~/.bashrc`
 		```
 
 	* Copy this into the file (at the bottom) and save:
@@ -28,7 +27,41 @@
 		eval "$(docker-machine env docker-machine-dev)"
 		```
 
-5. Now we are going to check that everything installed correctly (and you haven't skipped anything)
+
+5. Build the containers:
+
+    ```bash
+    $ docker-compose build
+    ```
+6. Start the application:
+
+    ```bash
+    $ docker-compose up web
+    ```
+7. Find the port for the application:
+ * On Linux with local Docker:
+
+   ```bash
+   xdg-open "http://localhost:$(docker-compose port web 3000 | cut -d':' -f2)"
+   ```
+  * On OSX with docker machine:
+
+    ```bash
+    $ open "http://$(docker-machine ip docker-machine-dev):$(docker-compose port web 3000 | cut -d':' -f2)"
+    ```
+
+ * As a side note you may replace the "open" with "echo" if you want it to just output it into your terminal so you can copy and paste it directly into your web browser
+
+If the dependencies change you will need to re-build the container, but otherwise your changes should propagate instantly.
+
+8. Last few tips!
+
+	* Make sure to keep the `$ docker-compose up web` running
+	* You will have to keep refreshing the page until all the data loads (when the page is done loading, refresh, and repeat until it loads. Just so you know this could take 1-2 hours)
+	* There is a good chance hummingbird won't even load and this is *most* likely not your fault and has to do with how hummingbird was coded (we are currently fixing this issue)
+	* Jump to "General Instructions" which will explain how to pull hummingbird from github (and all the extra fun stuff you need to do)
+
+9. Debugging (read this if you have any errors or just want to check everything installed correctly)
 
 	* Type this in terminal:
 
@@ -57,40 +90,6 @@
 	**docker-machine-dev**            virtualbox   Running   **tcp://192.168.99.100:2376**
 
 	* What is important is that your name is the same (and there might be a little '.' to show its active)
-
-
-6. Build the containers:
-
-    ```bash
-    $ docker-compose build
-    ```
-7. Start the application:
-
-    ```bash
-    $ docker-compose up web
-    ```
-8. Find the port for the application:
- * On Linux with local Docker:
-
-   ```bash
-   $ xdg-open "http://$(docker-machine ip docker-machine-dev):$(docker-compose port web 3000 | cut -d':' -f2)"
-   ```
-  * On OSX with boot2docker:
-
-    ```bash
-    $ open "http://$(docker-machine ip docker-machine-dev):$(docker-compose port web 3000 | cut -d':' -f2)"
-    ```
-
- * As a side note you may replace the "open" with "echo" if you want it to just output it into your terminal so you can copy and paste it directly into your web browser
-
-If the dependencies change you will need to re-build the container, but otherwise your changes should propagate instantly.
-
-9. Last few tips!
-
-	* Make sure to keep the `$ docker-compose up web` running
-	* You will have to keep refreshing the page until all the data loads (when the page is done loading, refresh, and repeat until it loads. Just so you know this could take 1-2 hours)
-	* There is a good chance hummingbird won't even load and this is *most* likely not your fault and has to do with how hummingbird was coded (we are currently fixing this issue)
-	* Jump to "General Instructions" which will explain how to pull hummingbird from github (and all the extra fun stuff you need to do)
 
 # OS X
 **Note:** *We recommend trying Docker Machine with the Docker instructions before you try this.*
