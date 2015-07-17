@@ -1,4 +1,4 @@
-# Docker (Recommended)
+# Docker (Recommended OS X only)
 
 1. Installing [Docker](https://docs.docker.com/installation/) and [docker-compose](https://docs.docker.com/compose/install/) and [docker-machine](https://docs.docker.com/machine/)
 2. Make sure you have **curl** installed. **Recommend:** Using [Homebrew](http://brew.sh/) on OS X
