@@ -2,10 +2,10 @@
 ## OSX
 Install docker, docker-compose, and docker-machine.  You can use this script to do that automatically:
 
-    ```bash
-    curl -sL https://gist.githubusercontent.com/MiLk/f08cc6b5ded20ef46c5b/raw/d44a35a3e07372118584d3bdaf2d5620e6b245c8/install.sh | sh
-    echo 'eval "$(docker-machine env docker-machine-dev)"' >> ~/.bashrc`
-    ```
+```bash
+curl -sL https://gist.githubusercontent.com/MiLk/f08cc6b5ded20ef46c5b/raw/d44a35a3e07372118584d3bdaf2d5620e6b245c8/install.sh | sh
+echo 'eval "$(docker-machine env docker-machine-dev)"' >> ~/.bashrc`
+```
 
 ## Windows
 Install Docker, Docker Compose, and Docker Machine using the instructions on their website.
