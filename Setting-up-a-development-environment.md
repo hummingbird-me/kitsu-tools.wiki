@@ -14,6 +14,13 @@ Install Docker, Docker Compose, and Docker Machine using the instructions on the
 Use your distribution's package manager to install docker and docker-compose.
 
 # Step 2: Build the containers
+
+Go to cloned hummingbird repository
+
+```bash
+$ cd hummingbird
+```
+
 ```bash
 $ docker-compose build
 ```
