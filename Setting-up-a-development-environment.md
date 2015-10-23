@@ -1,17 +1,10 @@
 # Step 1: Get Docker & Friends
-## OSX
-Install docker, docker-compose, and docker-machine.  You can use this script to do that automatically:
 
-```bash
-curl -sL https://gist.githubusercontent.com/MiLk/f08cc6b5ded20ef46c5b/raw/d44a35a3e07372118584d3bdaf2d5620e6b245c8/install.sh | sh
-echo 'eval "$(docker-machine env docker-machine-dev)"' >> ~/.bashrc`
-```
-
-## Windows
-Install Docker, Docker Compose, and Docker Machine using the instructions on their website.
+## OSX / Windows
+Install [Docker Toolbox](https://www.docker.com/docker-toolbox) which contains `docker`, `docker-compose`, and `docker-machine`.
 
 ## Linux
-Use your distribution's package manager to install docker and docker-compose.
+Use your distribution's package manager to install `docker` and `docker-compose`.
 
 # Step 2: Build the containers
 
@@ -36,12 +29,12 @@ $ docker-compose up web
  * On Linux with local Docker:
 
    ```bash
-   xdg-open "http://localhost:$(docker-compose port web 3000 | cut -d':' -f2)"
+   xdg-open "http://localhost:3000"
    ```
   * On OSX with docker machine:
 
     ```bash
-    $ open "http://$(docker-machine ip docker-machine-dev):$(docker-compose port web 3000 | cut -d':' -f2)"
+    $ open "http://$(docker-machine ip docker-machine-dev):3000"
     ```
 
  * As a side note you may replace the "open" with "echo" if you want it to just output it into your terminal so you can copy and paste it directly into your web browser
