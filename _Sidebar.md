@@ -11,6 +11,6 @@
 
 **Local Setup**  
 › [Docker](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#docker-recommended)  
-› [OS X](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#os-x)  
-› [Linux](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#ubuntudebian-linux)  
-› [Windows](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#windows)  
+› [OS X](https://github.com/hummingbird-me/hummingbird/wiki/Legacy-Installation-Methods#os-x)  
+› [Linux](https://github.com/hummingbird-me/hummingbird/wiki/Legacy-Installation-Methods#ubuntudebian-linux)  
+› [Windows](https://github.com/hummingbird-me/hummingbird/wiki/Legacy-Installation-Methods#windows)  
