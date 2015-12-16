@@ -3,6 +3,8 @@
 ## OSX / Windows
 Install [Docker Toolbox](https://www.docker.com/docker-toolbox) which contains `docker`, `docker-compose`, and `docker-machine`.
 
+After Docker Toolbox is installed, run the program 'Docker Quickstart Terminal' to set-up your docker machine.
+
 ## Linux
 Use your distribution's package manager to install `docker` and `docker-compose`.
 
