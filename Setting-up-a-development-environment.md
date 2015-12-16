@@ -19,12 +19,15 @@ $ cd hummingbird
 ```bash
 $ docker-compose build
 ```
+If you get the error message
+$ ERROR: Couldn't connect to Docker daemon - you might need to run `docker-machine start default`.
+You should confirm that you've ran 'Docker Quickstart Terminal' and if so - attempt the command again in a new terminal window.
+
 # Step 3: Start the application
 
 ```bash
 $ docker-compose up web
 ```
-If you get the error message "ERROR: Couldn't connect to Docker daemon - you might need to run `docker-machine start default`.", confirm that you've ran 'Docker Quickstart Terminal' and if so - attempt the command again in a new terminal window.
 
 # Step 4: Test it
 
