@@ -19,7 +19,7 @@ $ cd hummingbird
 ```bash
 $ docker-compose build
 ```
-If you get the error message
+If you get the following error message:
 ```bash
 ERROR: Couldn't connect to Docker daemon - you might need to run `docker-machine start default`.
 ```
