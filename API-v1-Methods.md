@@ -135,7 +135,7 @@ This method requires authentication.
 
 #### Response
 
-Returns `200 OK` if succeeds, `401 Unauthorized` if authentication token is invalid, `500 Internal Server Error` otherwise.
+Returns `201 OK` if succeeds, `401 Unauthorized` if authentication token is invalid, `500 Internal Server Error` otherwise.
 
 Returns `true`.
 
