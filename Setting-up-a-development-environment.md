@@ -1,53 +1,42 @@
 # Step 1: Get Docker & Friends
 
-## OSX / Windows
+### OSX / Windows
 Install [Docker Toolbox](https://www.docker.com/docker-toolbox) which contains `docker`, `docker-compose`, and `docker-machine`.
 
-After Docker Toolbox is installed, run the program 'Docker Quickstart Terminal' to set-up your docker machine.
+After Docker Toolbox is installed, run the program 'Docker Quickstart Terminal' to set-up your docker machine. This will, by default, create a docker machine named `default` on which we will run our hummingbird containers.
 
-## Linux
+### Linux
 Use your distribution's package manager to install `docker` and `docker-compose`.
 
-# Step 2: Build the containers
+# Step 2: Get your Hummingbird
+Clone the Hummingbird repository from GitHub from `git@github.com:hummingbird-me/hummingbird.git`    
+     
+Make sure to navigate to the repository directory `cd hummingbird`
 
-Go to cloned hummingbird repository
+# Step 3: Build and get it up in the air
+In order to build and run, run the setup scripts via `./bin/setup && ./bin/start`
 
-```bash
-$ cd hummingbird
-```
-
-```bash
-$ docker-compose build
-```
 If you get the following error message:
 ```bash
 ERROR: Couldn't connect to Docker daemon - you might need to run `docker-machine start default`.
 ```
 You should confirm that you've ran 'Docker Quickstart Terminal' and if so - attempt the command again in a new terminal window.
 
-# Step 3: Start the application
-
-```bash
-$ docker-compose up web
-```
-
-# Step 4: Test it
-
-1. Find the port for the application:
- * On Linux with local Docker:
-
-   ```bash
-   xdg-open "http://localhost:3000"
-   ```
-  * On OSX with docker machine:
-
-    ```bash
-    $ open "http://$(docker-machine ip docker-machine-dev):3000"
-    ```
-
- * As a side note you may replace the "open" with "echo" if you want it to just output it into your terminal so you can copy and paste it directly into your web browser
+# Step 4: Test if it's flying
+Find the address and port for the application and open it in your browser.
+- On Linux with local docker: `xdg-open "http://localhost:3000"`
+- OSX / Windows with docker machine: `open "http://$(docker-machine ip default):${$(docker-compose port nginx 80)//0[.:]/}"`
 
 If the dependencies change you will need to re-build the container, but otherwise your changes should propagate instantly.
+
+     
+     
+     
+=====
+     
+     
+     
+
 
 # ProTips
 
