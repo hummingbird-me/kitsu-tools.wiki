@@ -1,7 +1,7 @@
 # Step 1: Get Docker & Friends
 
 ### OSX / Windows
-Install [Docker Toolbox](https://www.docker.com/docker-toolbox) which contains `docker`, `docker-compose`, and `docker-machine`.
+Install [Docker for Mac](https://docs.docker.com/docker-for-mac/)/[Docker for Windows](https://docs.docker.com/docker-for-windows/) or [Docker Toolbox](https://www.docker.com/docker-toolbox) which contains `docker`, `docker-compose`, and `docker-machine`.
 
 After Docker Toolbox is installed, run the program 'Docker Quickstart Terminal' to set-up your docker machine. This will, by default, create a docker machine named `default` on which we will run our hummingbird containers.
 
@@ -25,25 +25,16 @@ You should confirm that you've ran 'Docker Quickstart Terminal' and if so - atte
 # Step 4: Test if it's flying
 Find the address and port for the application and open it in your browser.
 - On Linux with local docker: `xdg-open "http://localhost:3000"`
-- OSX / Windows with docker machine: `open "http://$(docker-machine ip default):${$(docker-compose port nginx 80)//0[.:]/}"`
+- OSX / Windows with Docker Toolbox/Machine: `open "http://$(docker-machine ip default):${$(docker-compose port nginx 80)//0[.:]/}"`
+- OSX / Windows with Docker for Mac/Windows: `open "http://localhost:${$(docker-compose port nginx 80)//0[.:]/}"`
 
-If the dependencies change you will need to re-build the container, but otherwise your changes should propagate instantly.
+If the dependencies change you will need to rebuild the container with `./bin/rebuild [container]`, but otherwise your changes should propagate instantly.  If you find that changes aren't propagating, try an rsync-based solution such as [Dinghy (OS X)](https://github.com/codekitchen/dinghy)
 
-     
-     
-     
 =====
-     
-     
-     
-
 
 # ProTips
 
 	* Make sure to keep the `$ docker-compose up web` running
-	* You will have to keep refreshing the page until all the data loads (when the page is done loading, refresh, and repeat until it loads. Just so you know this could take 1-2 hours)
-	* There is a good chance hummingbird won't even load and this is *most* likely not your fault and has to do with how hummingbird was coded (we are currently fixing this issue)
-	* Jump to "General Instructions" which will explain how to pull hummingbird from github (and all the extra fun stuff you need to do)
 
 9. Debugging (read this if you have any errors or just want to check everything installed correctly)
 
