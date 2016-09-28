@@ -157,6 +157,8 @@ Returns `201 Created` if succeeds, `401 Unauthorized` otherwise.
 
 Returns user's authentication token as a JSON string (i.e. in double quotes). This token must be used as the `auth_token` parameter for methods that require authentication.
 
+You can decode the returned token using a [JWT](https://jwt.io/ "JWT") library and use the `sub` section in the payload as an UID for the requested user.
+
 ## User – Get information
 
     GET /users/{username}
