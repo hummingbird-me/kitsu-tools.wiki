@@ -141,7 +141,7 @@ simple | advanced
 
 - **`name`** Username.
 - **`waifu`** The name of waifu/husbando.
-- **`waifu_or_husbando`** Can be one of `Waifu`, `Husbando`.
+- **`waifu_or_husbando`** Can be one of `Waifu`, `Husbando` (in some cases, other values).
 - **`waifu_slug`** Slug of the anime waifu/husbando belongs to.
 - **`waifu_char_id`** Character ID.
 - **`location`**
