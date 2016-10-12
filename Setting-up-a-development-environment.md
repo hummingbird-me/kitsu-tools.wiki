@@ -1,9 +1,10 @@
 # Step 1: Get Docker & Friends
 
 ### OSX / Windows
-Install [Docker for Mac](https://docs.docker.com/docker-for-mac/)/[Docker for Windows](https://docs.docker.com/docker-for-windows/) or [Docker Toolbox](https://www.docker.com/docker-toolbox) which contains `docker`, `docker-compose`, and `docker-machine`.
+If you are on Mac, check out [Docker for Mac](https://docs.docker.com/docker-for-mac/)     
+If you are on Windows, check out [Docker for Windows](https://docs.docker.com/docker-for-windows/)
 
-After Docker Toolbox is installed, run the program 'Docker Quickstart Terminal' to set-up your docker machine. This will, by default, create a docker machine named `default` on which we will run our hummingbird containers.
+These will install `docker`, `docker-compose`, and `docker-machine` on your machine.
 
 ### Linux
 Use your distribution's package manager to install `docker` and `docker-compose`.
@@ -14,7 +15,7 @@ Clone the Hummingbird repository from GitHub from `git@github.com:hummingbird-me
 Make sure to navigate to the repository directory `cd hummingbird`
 
 # Step 3: Build and get it up in the air
-In order to build and run, run the setup scripts via `./bin/setup && ./bin/start`
+In order to pull, build and run, just run `bin/setup` and follow the instructions
 
 If you get the following error message:
 ```bash
@@ -24,6 +25,7 @@ You should confirm that you've ran 'Docker Quickstart Terminal' and if so - atte
 
 # Step 4: Test if it's flying
 Find the address and port for the application and open it in your browser.
+You can do this running `bin/open` or manually
 - On Linux with local docker: `xdg-open "http://localhost:3000"`
 - OSX / Windows with Docker Toolbox/Machine: `open "http://$(docker-machine ip default):${$(docker-compose port nginx 80)//0[.:]/}"`
 - OSX / Windows with Docker for Mac/Windows: `open "http://localhost:${$(docker-compose port nginx 80)//0[.:]/}"`
