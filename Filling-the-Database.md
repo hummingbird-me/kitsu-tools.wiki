@@ -11,7 +11,8 @@
    ```
    bin/rake chewy:reset
    ```
-4. Import Poster Images
+4. Import Poster Images:
+
    ```
    bin/rake importers:hummingbird:posters[200]
    ```
