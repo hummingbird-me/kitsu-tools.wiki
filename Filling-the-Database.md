@@ -9,7 +9,11 @@
 3. Set up Elasticsearch:
 
    ```
-   bin/rake chewy:reset`
+   bin/rake chewy:reset
+   ```
+4. Import Poster Images
+   ```
+   bin/rake importers:hummingbird:posters[200]
    ```
 
 --------
