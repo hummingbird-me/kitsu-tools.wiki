@@ -1,6 +1,10 @@
 # Hummingbird
 **General**  
 › [Contributing](https://github.com/hummingbird-me/hummingbird/blob/master/CONTRIBUTING.md)  
+› [License](https://github.com/hummingbird-me/hummingbird/blob/the-future/LICENSE)
+
+**Local Setup**  
+› [Docker](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#docker-recommended)
 › [Filling the Database](https://github.com/hummingbird-me/hummingbird/wiki/Filling-the-Database)
 
 **API Usage**  
@@ -8,6 +12,3 @@
 › **V1**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/API-v1-Methods), [Structures](https://github.com/hummingbird-me/hummingbird/wiki/API-v1-Structures)  
 › **V2**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/API-v2-Methods), [Structures](https://github.com/hummingbird-me/hummingbird/wiki/API-v2-Structures)  
 › **Forum**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/Forum-API-Methods)
-
-**Local Setup**  
-› [Docker](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#docker-recommended)
