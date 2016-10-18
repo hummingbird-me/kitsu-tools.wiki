@@ -4,7 +4,7 @@
 › [License](https://github.com/hummingbird-me/hummingbird/blob/the-future/LICENSE)
 
 **Local Setup**  
-› [Docker](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#docker-recommended)
+› [Docker](https://github.com/hummingbird-me/hummingbird/wiki/Setting-up-a-development-environment#docker-recommended)      
 › [Filling the Database](https://github.com/hummingbird-me/hummingbird/wiki/Filling-the-Database)
 
 **API Usage**  
