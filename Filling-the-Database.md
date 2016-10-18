@@ -14,12 +14,12 @@
 4. Import Poster Images:
 
    ```
-   bin/rake importers:hummingbird:posters[200]
+   bin/rake "importers:hummingbird:posters[200]"
    ```
 5. Import Cover Images:
 
    ```
-   bin/rake importers:hummingbird:covers[200]
+   bin/rake "importers:hummingbird:covers[200]"
    ```
 
 --------
