@@ -3,7 +3,7 @@
 If you set up your development environment for the first time, `bin/setup` will offer you to do all of this automatically for you.    
 If you already have an environment set up, you can also use `bin/seed` to execute all of the steps described below.
 ```bash
-bin/seed                       # all in one
+bin/seed                       # All in one
 
 bin/seed download              # Step 1
 bin/seed import db             # Step 2
