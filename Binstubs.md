@@ -83,6 +83,10 @@ Will run the interactive setup. This should be done right after the meta reposit
 **Usage:** `bin/start [client, server, router, redis, sidekiq, postgres, elasticsearch]`    
 Will start the given container. If no container is specified, all containers will be started.
 
+### bin/status
+**Usage:** `bin/status`    
+Will list the status of all docker container in our environment.
+
 ### bin/stop
 **Usage:** `bin/stop [client, server, router, redis, sidekiq, postgres, elasticsearch]`    
 Will stop the given container. If no container is specified, all containers will be stopped.
