@@ -10,7 +10,8 @@ These will install `docker`, `docker-compose`, and `docker-machine` on your mach
 Use your distribution's package manager to install `docker` and `docker-compose`.
 
 # Step 2: Get your Hummingbird
-Clone the Hummingbird repository from GitHub from `git@github.com:hummingbird-me/hummingbird.git`    
+Fork the client and server repository on GitHub, so you can work on feature branches from your own fork. Then
+clone the Hummingbird repository from GitHub from `git@github.com:hummingbird-me/hummingbird.git`    
      
 Make sure to navigate to the repository directory `cd hummingbird`
 
