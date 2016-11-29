@@ -9,7 +9,7 @@ bin/seed download              # Step 1
 bin/seed import db             # Step 2
 bin/seed reindex               # Step 3
 bin/seed import posters 200    # Step 4
-bin/seed import posters 200    # Step 5
+bin/seed import covers 200     # Step 5
 bin/seed clean                 # Remove the downloaded db dump
 ```
 
