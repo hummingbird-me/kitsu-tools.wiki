@@ -8,6 +8,10 @@ For easier access, you can add `./bin` or/and `../bin` to your $PATH, in order t
 **Usage:** `bin/address`    
 Will return the ip address of your local docker machine. If you are running docker natively on your machine, it will return localhost.
 
+### bin/attach
+**Usage:** `bin/attach [client, server, router, redis, sidekiq, postgres, elasticsearch]`    
+Will attach a bash shell to the specified container.
+
 ### bin/bower
 **Usage:** `bin/bower [...]`    
 Will proxy the command you pass it to bower running in the hummingbird client container.
