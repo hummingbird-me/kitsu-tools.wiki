@@ -26,7 +26,7 @@ You should confirm that you've ran 'Docker Quickstart Terminal' and if so - atte
 
 # Step 4: Test if it's flying
 Find the address and port for the application and open it in your browser.
-You can do this running `bin/open` or manually
+You can do this running `bin/open-browser` or manually
 - On Linux with local docker: `xdg-open "http://localhost:3000"`
 - OSX / Windows with Docker Toolbox/Machine: `open "http://$(docker-machine ip default):${$(docker-compose port nginx 80)//0[.:]/}"`
 - OSX / Windows with Docker for Mac/Windows: `open "http://localhost:${$(docker-compose port nginx 80)//0[.:]/}"`
