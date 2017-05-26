@@ -3,7 +3,7 @@ This reference document will help developers integrate Hummingbird with their ow
 
 Currently there are two different versions of the API in use:
 
-## API v1
+## API v1 (Deprecated)
 
 This is the stable API that is already implemented in many applications. It is recommended to use API v1 for any long-running projects. Minor additions or bug fixes can be made, but all these changes are guaranteed to be backwards compatible.
 
@@ -33,7 +33,7 @@ This is the stable API that is already implemented in many applications. It is r
 - [Story object](API-v1-Structures#story-object)
 - [Substory object](API-v1-Structures#substory-object)
 
-## API v2
+## API v2 (Deprecated)
 
 This is the new version of the Hummingbird API that will provide a lot more information than API v1 once it's finished. Note that anything under API v2 is subject to change. Use at your own risk. 
 
