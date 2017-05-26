@@ -1,4 +1,4 @@
-# Hummingbird
+# Kitsu
 **General**  
 › [Contributing](https://github.com/hummingbird-me/hummingbird/blob/master/CONTRIBUTING.md)  
 › [License](https://github.com/hummingbird-me/hummingbird/blob/the-future/LICENSE)
