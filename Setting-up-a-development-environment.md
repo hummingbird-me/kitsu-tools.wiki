@@ -24,6 +24,23 @@ ERROR: Couldn't connect to Docker daemon - you might need to run `docker-machine
 ```
 You should confirm that you've ran 'Docker Quickstart Terminal' and if so - attempt the command again in a new terminal window.
 
+If you get the following error message:
+```bash
+gzcat: command not found
+```
+You can change line 67 of bin/seed with this:
+```bash
+-  gzcat "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
++  gunzip -c  "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
+```
+
+If you continue having problems try this:
+```bash
+-  gzcat "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
++  zcat  "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
+```
+
+
 # Step 4: Test if it's flying
 Find the address and port for the application and open it in your browser.
 You can do this running `bin/open-browser` or manually
