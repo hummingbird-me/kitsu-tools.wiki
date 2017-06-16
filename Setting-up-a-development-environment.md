@@ -28,7 +28,7 @@ If you get the following error message:
 ```bash
 gzcat: command not found
 ```
-You can change line 67 of bin/seed with this:
+You can change line 67 of 'bin/seed' script with this:
 ```bash
 -  gzcat "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
 +  gunzip -c  "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
