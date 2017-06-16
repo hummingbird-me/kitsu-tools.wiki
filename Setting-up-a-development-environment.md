@@ -28,14 +28,14 @@ If you get the following error message:
 ```bash
 gzcat: command not found
 ```
-You can change line 67 of 'bin/seed' script with this:
-```bash
+You can change line 67 of `bin/seed` script with this:
+```diff
 -  gzcat "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
 +  gunzip -c  "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
 ```
 
 If you continue having problems try this:
-```bash
+```diff
 -  gzcat "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
 +  zcat  "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
 ```
