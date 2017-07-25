@@ -3,4 +3,4 @@
 [Facebook](https://www.facebook.com/hummingbird.me?fref=ts) •
 [Community](http://forums.hummingbird.me) • 
 Slack • 
-[Website](http://hummingbird.me)
+[Website](https://kitsu.io)
