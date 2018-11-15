@@ -15,7 +15,7 @@ bin/seed clean                 # Remove the downloaded db dump
 
 ------
 
-1. Download [our media database dump](https://www.dropbox.com/s/ui1xaialiq67bnu/anime.sql.gz?dl=0)
+1. Download [our media database dump](https://s3.amazonaws.com/kitsu-dev-dumps/2018-11-04.sql.gz)
 2. Import the dump to your database:
    
    ```
