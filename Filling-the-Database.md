@@ -1,3 +1,5 @@
+**:warning: This is for seeding a development server with sample data. This cannot be used to make a copy of the Kitsu database**
+
 # Get data into your development server
 
 If you set up your development environment for the first time, `bin/setup` will offer you to do all of this automatically for you.    
@@ -15,7 +17,7 @@ bin/seed clean                 # Remove the downloaded db dump
 
 ------
 
-1. Download [our media database dump](https://s3.amazonaws.com/kitsu-dev-dumps/2018-11-04.sql.gz)
+1. Download [our media database dump](https://s3.amazonaws.com/kitsu-dev-dumps/2018-11-04.sql.gz) (2018-11-04)
 2. Import the dump to your database:
    
    ```
