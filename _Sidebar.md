@@ -10,4 +10,3 @@
 
 **API Usage**  
 › [API Reference](http://docs.kitsu.apiary.io)  
-› **Forum**: [Methods](https://github.com/hummingbird-me/hummingbird/wiki/Forum-API-Methods)
