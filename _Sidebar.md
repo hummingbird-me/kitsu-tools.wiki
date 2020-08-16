@@ -9,4 +9,6 @@
 › [Filling the Database](https://github.com/hummingbird-me/hummingbird/wiki/Filling-the-Database)
 
 **API Usage**  
-› [API Reference](http://docs.kitsu.apiary.io)  
+› [JSON:API (on Apiary.io)](https://docs.kitsu.apiary.io)  
+› [JSON:API (WIP rewrite of docs)](https://hummingbird-me.github.io/api-docs)  
+› [GraphQL (Pre-Production)](https://kitsu.io/api/playground)  
