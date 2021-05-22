@@ -9,13 +9,13 @@ These will install `docker`, `docker-compose`, and `docker-machine` on your mach
 ### Linux
 Use your distribution's package manager to install `docker` and `docker-compose`.
 
-# Step 2: Get your Hummingbird
-Fork the [client](https://github.com/hummingbird-me/hummingbird-client) and [server](https://github.com/hummingbird-me/hummingbird-server) repository on GitHub, so you can work on feature branches from your own fork. Then
-clone the Hummingbird repository from GitHub from `git@github.com:hummingbird-me/hummingbird.git`    
+# Step 2: Get your own Kitsu
+Fork the [client](https://github.com/hummingbird-me/kitsu-web) and [server](https://github.com/hummingbird-me/kitsu-server) repository on GitHub, so you can work on feature branches from your own fork. Then
+clone the Kitsu Tools repository from GitHub from `git@github.com:hummingbird-me/kitsu-tools.git`    
      
-Make sure to navigate to the repository directory `cd hummingbird`
+Make sure to navigate to the repository directory `cd kitsu-tools`
 
-# Step 3: Build and get it up in the air
+# Step 3: Run the setup!
 In order to pull, build and run, just run `bin/setup` and follow the instructions
 
 If you get the following error message:
