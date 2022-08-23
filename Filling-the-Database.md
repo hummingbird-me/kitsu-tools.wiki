@@ -21,7 +21,7 @@ bin/seed clean                 # Remove the downloaded db dump
 2. Import the dump to your database:
    
    ```
-   gzcat anime.sql.gz | bin/psql hummingbird_development
+   gzcat anime.sql.gz | bin/psql kitsu_development
    ```
 3. Set up Elasticsearch:
 
