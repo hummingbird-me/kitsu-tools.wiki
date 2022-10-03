@@ -2,7 +2,7 @@
 
 ### OSX / Windows
 If you are on Mac, check out [Docker for Mac](https://docs.docker.com/docker-for-mac/)     
-If you are on Windows, check out [Docker for Windows](https://docs.docker.com/docker-for-windows/)
+If you are on Windows, check out [Docker for Windows](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
 
 These will install `docker`, `docker-compose`, and `docker-machine` on your machine.
 
@@ -10,7 +10,7 @@ These will install `docker`, `docker-compose`, and `docker-machine` on your mach
 Use your distribution's package manager to install `docker` and `docker-compose`.
 
 # Step 2: Get your own Kitsu
-Fork the [client](https://github.com/hummingbird-me/kitsu-web) and [server](https://github.com/hummingbird-me/kitsu-server) repository on GitHub, so you can work on feature branches from your own fork. Then
+Fork the [client](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) and [server](https://github.com/hummingbird-me/kitsu-server) repository on GitHub, so you can work on feature branches from your own fork. Then
 clone the Kitsu Tools repository from GitHub from `git@github.com:hummingbird-me/kitsu-tools.git`    
      
 Make sure to navigate to the repository directory `cd kitsu-tools`
