@@ -1,13 +1,13 @@
 # Step 1: Get Docker & Friends
 
 ### OSX / Windows
-If you are on Mac, check out [Docker for Mac](https://docs.docker.com/docker-for-mac/)     
-If you are on Windows, check out [Docker for Windows](https://docs.docker.com/docker-for-windows/)
+If you are on Mac, check out [Docker for Mac](https://docs.docker.com/desktop/install/mac-install/)     
+If you are on Windows, check out [Docker for Windows](https://docs.docker.com/desktop/install/windows-install/)
 
-These will install `docker`, `docker-compose`, and `docker-machine` on your machine.
+These will install `docker`, `docker compose`, and `docker-machine` on your machine.
 
 ### Linux
-Use your distribution's package manager to install `docker` and `docker-compose`.
+Use your distribution's package manager to install `docker` and `docker-compose-plugin`.
 
 # Step 2: Get your own Kitsu
 Fork the [client](https://github.com/hummingbird-me/kitsu-web) and [server](https://github.com/hummingbird-me/kitsu-server) repository on GitHub, so you can work on feature branches from your own fork. Then
@@ -30,14 +30,14 @@ gzcat: command not found
 ```
 You can change line 67 of `bin/seed` script with this:
 ```diff
--  gzcat "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
-+  gunzip -c  "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
+-  gzcat "$DB_FILE_NAME" | psql "$DB_TARGET_ID"
++  gunzip -c  "$DB_FILE_NAME" | psql "$DB_TARGET_ID"
 ```
 
 If you continue having problems try this:
 ```diff
--  gzcat "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
-+  zcat  "$DB_FILE_NAME" | bin/psql "$DB_TARGET_ID"
+-  gzcat "$DB_FILE_NAME" | psql "$DB_TARGET_ID"
++  zcat  "$DB_FILE_NAME" | psql "$DB_TARGET_ID"
 ```
 
 
