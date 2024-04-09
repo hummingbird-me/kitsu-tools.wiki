@@ -10,33 +10,21 @@ bin/seed                       # All in one
 bin/seed download              # Step 1
 bin/seed import db             # Step 2
 bin/seed reindex               # Step 3
-bin/seed import posters 200    # Step 4
-bin/seed import covers 200     # Step 5
 bin/seed clean                 # Remove the downloaded db dump
 ```
 
 ------
 
-1. Download [our media database dump](https://s3.amazonaws.com/kitsu-dev-dumps/2018-11-04.sql.gz) (2018-11-04)
+1. Download [our media database dump](https://f002.backblazeb2.com/file/kitsu-dumps/latest.sql.gz) (Dumped weekly)
 2. Import the dump to your database:
    
    ```
-   gzcat anime.sql.gz | bin/psql kitsu_development
+   gzcat latest.sql.gz | bin/psql kitsu_development
    ```
 3. Set up Elasticsearch:
 
    ```
    bin/rake chewy:reset
-   ```
-4. Import Poster Images:
-
-   ```
-   bin/rake "importers:hummingbird:posters[200]"
-   ```
-5. Import Cover Images:
-
-   ```
-   bin/rake "importers:hummingbird:covers[200]"
    ```
 
 --------
